@@ -10,7 +10,6 @@ export default defineConfig({
   //Deploy normal project
   base: '/project-489/',
   site: 'https://dominicnikolai.github.io/project-489/'
-
   //Localhost
   // site: 'http://localhost:4321/'
 });
